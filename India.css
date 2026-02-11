@@ -1,0 +1,318 @@
+.*{
+	margin: 0px;
+	padding: 0px;
+}
+.hero-section{
+	display: flex;
+	background-color: #0b5fa5;
+	color: white;
+	height: 120px;
+	width: 100%;
+
+}
+.hero-img img{
+	height: 120px;
+	margin-left: 160px;
+}
+.hero-india{
+	line-height: 0;
+	padding-bottom:10px ;
+}
+.hero-imag img{
+    height: 70px;
+    width: 100 px;
+    margin-top: 40px;
+    margin-left: 300px;
+}
+.hero-logout{
+	display: flex;
+	color: white;
+	
+	background-color: darkblue ;
+	
+}
+.hero-log{
+	display: flex;
+	margin-left: 190px;
+	gap: 20px;
+
+}
+.hero-vir{
+	margin-left: 150px;
+
+}
+.nav-bar{
+	border: 2PX solid black;
+	border-radius: 2PX;
+	
+	align-content: center;
+}
+.h3{
+	margin-left: 200px;
+}
+.main-form{
+	height: 900px;
+	width: 1100px;
+	border: 2px solid black;
+	margin-left: 110px;
+	
+}
+.main-program{
+	border: 1px solid black;
+	margin-top: 20px;
+	height: 80px;
+	width: 1040px;
+	margin-left: 30px;
+}
+.main-search{
+	margin-top: 10px;
+	margin-left: 10px;
+	display: flex;
+	gap: 110px;
+	align-items: center;
+	
+}
+.select{
+   height: 30px;
+   width: 200px;
+}
+.btn{
+	height: 30px;
+	width: 70px;
+	background-color: blue;
+	color: white;
+	margin-left: 50px;
+	border-radius: 5px;
+	border: none;
+}
+.btn:hover{
+	height: 30px;
+	width: 70px;
+	background-color: black;
+	color: white;
+	margin-left: 50px;
+	border-radius: 5px;
+	border: none;
+}
+.main-size{
+	display: flex;
+	gap: 270px;
+	margin-left: 40px;
+	color: darkred;
+	line-height: 0;
+}
+.main-all{
+	border: 1px solid black;
+	height: 730px;
+	margin-left: 30px;	
+   width: 1040px;
+   display: flex;
+}
+
+.main-text{
+	display: flex;
+	margin-left: 20px;
+	margin-top: 20px;
+	gap: 10px;
+}
+.text{
+	height: 20px;
+	width: 230px;
+}
+.main-so{
+	display: flex;
+	margin-left: 20px;
+	margin-top: 20px;
+	gap: 10px;
+}
+.text1{
+	height: 20px;
+	width: 270px;
+}
+.main-inhindi{
+	margin-left: 20px;
+	margin-top: 20px;
+    
+}
+.text2{
+	height: 20px;
+	width: 480px;
+}
+.main-birth{
+	margin-left: 20px;
+	margin-top: 20px;
+	line-height: 0px;
+}
+.main-birth h6{
+	
+	margin-top: 20px;
+	line-height: 0px;
+	color: green;
+}
+.main-in{
+	height: 20px;
+	width: 480px;
+}
+.form-gender{
+	margin-left: 20px;
+	margin-top: 20px;
+	gap: 20px;
+}
+.Form-physically{
+	margin-left: 20px;
+	margin-top: 20px;
+
+}
+.form-Whether{
+	display: flex;
+	gap: 90px;
+	margin-left: 20px;
+	margin-top: 20px;
+}
+.form-Highest{
+	height: 30px;
+	width: 270px;
+}
+.form-identity{
+	margin-left: 20px;
+	margin-top: 20px;
+	gap: 20px;
+	display: flex;
+}
+.form-document{
+	height: 30px;
+	width: 220px;
+}
+.form-No{
+	height: 30px;
+	width: 240px;
+}
+.form-address{
+	margin-left: 30px;
+	margin-top: 30px;
+	line-height: 0;
+
+}
+.form-only{
+	height: 30px;
+	width: 470px;
+}
+.form-allowed{
+	display: flex;
+	margin-left: 30px;
+	margin-top: 20px;
+	gap: 20px;
+}
+.form-state{
+	height: 30px;
+	width: 230px;
+}
+.form-town{
+	display: flex;
+	margin-left: 30px;
+	margin-top: 20px;
+	gap: 20px;
+}
+.town{
+	height: 30px;
+	width: 220px;
+}
+.pin{
+	height: 30px;
+	width: 220px;
+}
+.E-mail{
+	display: flex;
+	margin-left: 30px;
+	margin-top: 20px;
+	gap: 20px;
+}
+.Mobile{
+	height: 30px;
+	width: 220px;
+}
+.form-Objective{
+	margin-left: 30px;
+	margin-top: 20px;
+
+}
+.form-fee{
+	margin-left: 30px;
+	margin-top: 20px;
+}
+.fee{
+	height: 30px;
+	width: 470px;
+}
+.form-photo{
+	margin-left: 30px;
+	margin-top: 20px;
+}
+.photo{
+	border: 1px solid black;
+	height: 30px;
+	width: 455px;
+	margin-top: 5px;
+	padding-left: 20px;
+	padding-top: 5px;
+
+}
+.form{
+	display: flex;
+}
+.form-code{
+	margin-left: 30px;
+	
+   line-height: 0;
+}
+.code{
+	height: 30px;
+	margin-top: 10px;
+}
+.enter{
+	line-height: 0;
+	border: 1px solid black;
+	height: 15px;
+	width: 60px;
+	padding-top: 20px;
+	margin-left: 3px;
+	margin-top: 2px;
+	color: blue;
+	background-color: skyblue;
+	border: none;
+}
+.save{
+	margin-left: 100px;
+	margin-top: 40px;
+	border: 2px solid black;
+	border-radius: 4px;
+	height: 30px;
+	width: 100px;
+	color: white;
+	background-color: blue;
+	border: none;
+}
+.save:hover{
+	margin-left: 100px;
+	margin-top: 40px;
+	border: 2px solid black;
+	border-radius: 4px;
+	height: 30px;
+	width: 100px;
+	color: white;
+	background-color: red;
+	border: none;
+
+}
+.footer{
+	background-color: blue;
+	color: white;
+	align-items: center;
+	margin-top: 30px;
+
+}
+.footer-web{
+	margin-left: 340px;
+	align-items: center;
+	align-content: center;
+}
